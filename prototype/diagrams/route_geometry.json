@@ -1,0 +1,424 @@
+{
+  "writer": "岔路设计文档优化 eadf4bef",
+  "viewBox": [
+    0,
+    0,
+    182,
+    164
+  ],
+  "nodes": [
+    {
+      "id": "start",
+      "x": 70,
+      "y": 0.5,
+      "w": 42,
+      "h": 14,
+      "title": "雨夜接单",
+      "lines": [
+        "出发送药"
+      ],
+      "image": null
+    },
+    {
+      "id": "tunnel",
+      "x": 39,
+      "y": 24.5,
+      "w": 49,
+      "h": 46,
+      "title": "隧道遇猫",
+      "lines": [
+        "放进后箱：记录“带猫”"
+      ],
+      "image": "cat_crouch.png"
+    },
+    {
+      "id": "bridge",
+      "x": 94,
+      "y": 24.5,
+      "w": 49,
+      "h": 46,
+      "title": "上桥摔车",
+      "lines": [
+        "桥线行驶画面｜扶车后继续"
+      ],
+      "image": "route_bridge.jpg"
+    },
+    {
+      "id": "merge",
+      "x": 69,
+      "y": 80.5,
+      "w": 44,
+      "h": 13,
+      "title": "两路汇合",
+      "lines": [
+        "片段 19｜重新上路"
+      ],
+      "image": null
+    },
+    {
+      "id": "rider",
+      "x": 66,
+      "y": 100.5,
+      "w": 50,
+      "h": 16,
+      "title": "遇到倒地骑手",
+      "lines": [
+        "停车帮助：记录“已助人”"
+      ],
+      "image": null
+    },
+    {
+      "id": "puddle",
+      "x": 66,
+      "y": 123.5,
+      "w": 50,
+      "h": 16,
+      "title": "经过路边水坑",
+      "lines": [
+        "“已助人”时可等待"
+      ],
+      "image": null
+    },
+    {
+      "id": "delivery",
+      "x": 66,
+      "y": 146.5,
+      "w": 50,
+      "h": 16,
+      "title": "取药并继续送达",
+      "lines": [
+        "“带猫”时切换取药镜头"
+      ],
+      "image": null
+    }
+  ],
+  "notes": [
+    {
+      "id": "note_tunnel",
+      "x": 0,
+      "y": 25,
+      "w": 34,
+      "h": 42,
+      "title": "隧道遇猫",
+      "lines": [
+        "绕开，或停车抱起。",
+        "抱起后可放回路边，",
+        "也可放进后箱；安置",
+        "选择不计时。"
+      ]
+    },
+    {
+      "id": "note_bridge",
+      "x": 148,
+      "y": 25,
+      "w": 34,
+      "h": 42,
+      "title": "上桥摔车",
+      "lines": [
+        "按住、叠加按键，再",
+        "横移鼠标并长按左键",
+        "完成扶车。动作输入",
+        "与回退规则见下一页。"
+      ]
+    },
+    {
+      "id": "note_start",
+      "x": 0,
+      "y": 81,
+      "w": 34,
+      "h": 27,
+      "title": "行车选择",
+      "lines": [
+        "岔路窗口限时；未在",
+        "窗口内选择，默认上",
+        "桥，行程继续。"
+      ]
+    },
+    {
+      "id": "note_rider",
+      "x": 148,
+      "y": 100,
+      "w": 34,
+      "h": 29,
+      "title": "骑手处",
+      "lines": [
+        "绕开，或停车帮助。",
+        "未选择帮助，也会沿",
+        "默认路线继续前行。"
+      ]
+    },
+    {
+      "id": "note_puddle",
+      "x": 0,
+      "y": 124,
+      "w": 34,
+      "h": 37,
+      "title": "水坑处",
+      "lines": [
+        "慢行先可选；变道按",
+        "计时开放。已助人时，",
+        "等待从窗口开始就与",
+        "慢行同时显示。"
+      ]
+    },
+    {
+      "id": "note_delivery",
+      "x": 148,
+      "y": 140,
+      "w": 34,
+      "h": 23,
+      "title": "取药处",
+      "lines": [
+        "带猫时切换取药镜头，",
+        "随后回到共同送药",
+        "路线。"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "split_bus",
+      "source": "start",
+      "target": null,
+      "points": [
+        [
+          91.0,
+          14.5
+        ],
+        [
+          91.0,
+          19.5
+        ],
+        [
+          63.5,
+          19.5
+        ],
+        [
+          118.5,
+          19.5
+        ]
+      ],
+      "arrow": false,
+      "kind": "bus"
+    },
+    {
+      "id": "to_tunnel",
+      "source": "start",
+      "target": "tunnel",
+      "points": [
+        [
+          63.5,
+          19.5
+        ],
+        [
+          63.5,
+          24.5
+        ]
+      ],
+      "arrow": true,
+      "kind": "story"
+    },
+    {
+      "id": "to_bridge",
+      "source": "start",
+      "target": "bridge",
+      "points": [
+        [
+          118.5,
+          19.5
+        ],
+        [
+          118.5,
+          24.5
+        ]
+      ],
+      "arrow": true,
+      "kind": "story"
+    },
+    {
+      "id": "merge_bus",
+      "source": null,
+      "target": null,
+      "points": [
+        [
+          63.5,
+          70.5
+        ],
+        [
+          63.5,
+          75.5
+        ],
+        [
+          118.5,
+          75.5
+        ],
+        [
+          118.5,
+          70.5
+        ]
+      ],
+      "arrow": false,
+      "kind": "bus"
+    },
+    {
+      "id": "to_merge",
+      "source": null,
+      "target": "merge",
+      "points": [
+        [
+          91.0,
+          75.5
+        ],
+        [
+          91.0,
+          80.5
+        ]
+      ],
+      "arrow": true,
+      "kind": "story"
+    },
+    {
+      "id": "merge_to_rider",
+      "source": "merge",
+      "target": "rider",
+      "points": [
+        [
+          91.0,
+          93.5
+        ],
+        [
+          91.0,
+          100.5
+        ]
+      ],
+      "arrow": true,
+      "kind": "story"
+    },
+    {
+      "id": "rider_to_puddle",
+      "source": "rider",
+      "target": "puddle",
+      "points": [
+        [
+          91.0,
+          116.5
+        ],
+        [
+          91.0,
+          123.5
+        ]
+      ],
+      "arrow": true,
+      "kind": "story"
+    },
+    {
+      "id": "puddle_to_delivery",
+      "source": "puddle",
+      "target": "delivery",
+      "points": [
+        [
+          91.0,
+          139.5
+        ],
+        [
+          91.0,
+          146.5
+        ]
+      ],
+      "arrow": true,
+      "kind": "story"
+    }
+  ],
+  "conditions": [
+    {
+      "mark": "带猫",
+      "flag": "catInBox",
+      "source": "tunnel",
+      "target": "delivery",
+      "when": "选择“放进后箱”时",
+      "effect": "27 切换 27b，随后继续 28"
+    },
+    {
+      "mark": "已助人",
+      "flag": "savedRider",
+      "source": "rider",
+      "target": "puddle",
+      "when": "停车帮助骑手",
+      "effect": "水坑窗口开始时显示等待选项"
+    }
+  ],
+  "ports": {
+    "start": {
+      "top": [
+        91.0,
+        0.5
+      ],
+      "bottom": [
+        91.0,
+        14.5
+      ]
+    },
+    "tunnel": {
+      "top": [
+        63.5,
+        24.5
+      ],
+      "bottom": [
+        63.5,
+        70.5
+      ]
+    },
+    "bridge": {
+      "top": [
+        118.5,
+        24.5
+      ],
+      "bottom": [
+        118.5,
+        70.5
+      ]
+    },
+    "merge": {
+      "top": [
+        91.0,
+        80.5
+      ],
+      "bottom": [
+        91.0,
+        93.5
+      ]
+    },
+    "rider": {
+      "top": [
+        91.0,
+        100.5
+      ],
+      "bottom": [
+        91.0,
+        116.5
+      ]
+    },
+    "puddle": {
+      "top": [
+        91.0,
+        123.5
+      ],
+      "bottom": [
+        91.0,
+        139.5
+      ]
+    },
+    "delivery": {
+      "top": [
+        91.0,
+        146.5
+      ],
+      "bottom": [
+        91.0,
+        162.5
+      ]
+    }
+  },
+  "common_gap": 7,
+  "semantics": "仅实线箭头为剧情；中文条件名直接标注行动与后果；无说明引线"
+}

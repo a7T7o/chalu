@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "project": "最后一帧·岔路",
+  "snapshotMeaning": "独立公开项目的作品集快照，不代表项目从快照日期开始制作",
+  "snapshotDate": "2026-12-19",
+  "publicScope": ["项目介绍", "设计与制作总结PDF", "离线HTML原型", "路线图", "代表性设计图"],
+  "notIncluded": ["旧版本归档", "内部审计材料", "生产缓存", "完整视频素材", "未核许可的第三方资源"],
+  "files": [
+    {"path":"README.md","bytes":3756,"sha256":"3F8D8E023A243232DCEFED713BFFC4F2CD2EA27D2BAC07FB0C1832CC45B33E25","kind":"独立作品集介绍"},
+    {"path":"index.html","bytes":8313,"sha256":"13C925A60D662A346CB20CE7DFDFD48C848E09A5B05F91B1562286E0A0474DB5","kind":"独立项目展示页"},
+    {"path":"docs/最后一帧_岔路_设计与制作总结.pdf","bytes":1395321,"sha256":"A13A517577D3C361396E654305751685C682952880D4E25F854FC803692A4BD2","kind":"V10六页设计与制作总结"},
+    {"path":"docs/来源与事实边界.md","bytes":5579,"sha256":"F2EB2F12B6C620DDDD7F27B76B055A40DA4D72ED2FB134A7A85170830343C989","kind":"来源与公开边界"},
+    {"path":"docs/状态与验证边界.md","bytes":1181,"sha256":"86501A29E23F548D6BB487F192390BEC6CC2DDD63397517A6FA822C856504E12","kind":"验证范围与限制"},
+    {"path":"prototype/design_summary.html","bytes":1949353,"sha256":"BC1EF5E06C79CCE39465330080C3B6F7BD949A3E6AC0C2171FD713C9C196D492","kind":"离线排版源稿"},
+    {"path":"prototype/document.css","bytes":10014,"sha256":"89E907437B19A16CA41AFF937A97AD5D5427DBF9714144D948E150A843FEAA20","kind":"排版样式"},
+    {"path":"prototype/diagrams/route.html","bytes":1931713,"sha256":"9D014D7437AED8891191D1A49D1567C0300D56DDBDBD9FF880748F4224CEDA09","kind":"独立路线图HTML"},
+    {"path":"prototype/diagrams/route.svg","bytes":1931035,"sha256":"EEDFCF6DBD204F392A37EE3D68419BCECD3EFA5E7DBEE35F404195D551FAE791","kind":"路线图SVG"},
+    {"path":"prototype/diagrams/route_geometry.json","bytes":7632,"sha256":"E83B7499A8B9B3612215FEB83DD45F1205C27C64C7AF0007BDF412AA9538A182","kind":"路线几何数据"},
+    {"path":"media/岔路_封面.jpg","bytes":333705,"sha256":"C34A7FAD72B767DAE8FB41811FA632FC00E8F34CB0A7A78ABCA0F4430DD2EB79","kind":"封面代表图"},
+    {"path":"media/岔路_扶车动作.jpg","bytes":117347,"sha256":"B640AA740765196F9609FA9B62AB76024BF53EF1E22DDC067DF3BA4CAC6931E1","kind":"扶车动作代表图"},
+    {"path":"media/岔路_猫支线.png","bytes":1320975,"sha256":"272E97D23FEFB3DA6303563919EA2D4C3D47BE236D17F61BF5FDB60224D9ECBD","kind":"猫支线代表图"},
+    {"path":"media/岔路_上桥.jpg","bytes":122625,"sha256":"1FFFC8DC105D240EF37DBA14519D8AD319A2E4824FA3A022255FC6BCCB537367","kind":"上桥路线代表图"},
+    {"path":"media/岔路_水坑选择.png","bytes":1336609,"sha256":"3432B13F91023CD51A333AB1F7B6FF06ACD59D71F3947C7FC96327A6AC97EDA5","kind":"共同后续代表图"}
+  ]
+}
